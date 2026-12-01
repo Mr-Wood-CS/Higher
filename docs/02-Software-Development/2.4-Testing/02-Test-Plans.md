@@ -17,7 +17,7 @@ A **final** test plan checks the finished program. **Comprehensive** means that 
 
 ## What Should You Test?
 
-Start with the **functional requirements** from [analysis](2.1-analysis.md). These describe what the program must do.
+Start with the **functional requirements** from [analysis](../2.1-Analysis/05-worked-example.md#functional-requirements). These describe what the program must do.
 
 Suppose a program must:
 

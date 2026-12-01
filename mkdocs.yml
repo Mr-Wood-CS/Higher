@@ -4,15 +4,18 @@ nav:
     - Home: 'index.md'
     - 01 - Development Methodologies: '01-Development-Methodologies/1.1-development-methodologies.md'
     - 02 - Software Design and Development:
-        - Analysis: '02-Software-Development/2.1-Analysis/2.1-analysis.md'
-          #- Analysis Tasks: '02-Software-Development/2.1.1-analysis-tasks.md'
+        - Analysis:
+          - Purpose: '02-Software-Development/2.1-Analysis/01-purpose.md'
+          - Scope: '02-Software-Development/2.1-Analysis/02-scope.md'
+          - Boundaries: '02-Software-Development/2.1-Analysis/03-boundaries.md'
+          - Scope vs Boundaries: '02-Software-Development/2.1-Analysis/04-scope-vs-boundaries.md'
+          - Worked Example: '02-Software-Development/2.1-Analysis/05-worked-example.md'
         - Design:
           - Explanation: '02-Software-Development/2.2-Design/01-design.md'
           - Data Flow In and Out: '02-Software-Development/2.2-Design/02-data-flow-in-out.md'
           - Structure Diagrams: '02-Software-Development/2.2-Design/03-structure-diagrams.md'
           - Pseudocode: '02-Software-Development/2.2-Design/04-pseudocode.md'
           - Wireframes: '02-Software-Development/2.2-Design/05-wireframes.md'
-          #- Design Tasks: '02-Software-Development/3.1.5-design-modules-data-flow-tasks.md'
         - Implementation:
           - Sub-programs:
             - Planning: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.1-sub-programs.md'
@@ -56,7 +59,7 @@ nav:
           - Fetch–Execute Cycle: '03-computer-systems/02-computer-architecture/2.2-fetch-execute-cycle.md'
           - System Performance: '03-computer-systems/02-computer-architecture/2.3-system-performance.md'
     - 04 - Database Design and Development:
-        - Overview: '04-database-development/index.md'
+        - Explanation: '04-database-development/index.md'
         - Analysis:
           - End-User Requirements: '04-database-development/1.1-End-User-Requirements.md'
           - Functional Requirements: '04-database-development/1.2-Functional-Requirements.md'
