@@ -4971,67 +4971,6 @@ their indexes must remain synchronised:</p>
 </ul>
 <p>Records provide another way to group related values. They are introduced in
 the next lesson.</p>
-<div class="admonition question">
-<p class="admonition-title">Check Your Understanding</p>
-<p>A shop needs a program that displays the name and price of each product.
-The main program is shown below, but the two parallel arrays have not yet
-been created.</p>
-<div class="language-python highlight"><table class="highlighttable"><tbody><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span>
-<span class="normal"><a href="#__codelineno-5-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="k">for</span> <span class="n">index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">product_names</span><span class="p">)):</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">product_names</span><span class="p">[</span><span class="n">index</span><span class="p">],</span> <span class="s2">"£"</span><span class="p">,</span> <span class="n">product_prices</span><span class="p">[</span><span class="n">index</span><span class="p">])</span>
-</span></code></pre></div></td></tr></tbody></table></div>
-<p>Create and test the completed program in Python. Take a screenshot showing
-your code and its output, then paste it into your workbook.</p>
-<p>You should:</p>
-<ol>
-<li>create <code>product_names</code> above the main program as a Python list containing
-   the strings <code>"Notebook"</code>, <code>"Pen"</code>, <code>"Folder"</code> and <code>"Pencil"</code>, in that order</li>
-<li>create <code>product_prices</code> as a parallel list containing the numeric values
-   <code>2.50</code>, <code>1.20</code>, <code>3.00</code> and <code>0.80</code>, in that order and without quotation marks</li>
-<li>make sure each price has the same index as its product</li>
-<li>identify the values stored at index <code>2</code> in both arrays</li>
-<li>explain why the program uses the same index with both arrays</li>
-</ol>
-<p>Use the following table to test your program:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: right;">Index</th>
-<th>Product name</th>
-<th style="text-align: right;">Product price</th>
-<th>Expected output</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: right;">0</td>
-<td>Notebook</td>
-<td style="text-align: right;">2.50</td>
-<td><code>Notebook £ 2.5</code></td>
-</tr>
-<tr>
-<td style="text-align: right;">1</td>
-<td>Pen</td>
-<td style="text-align: right;">1.20</td>
-<td><code>Pen £ 1.2</code></td>
-</tr>
-<tr>
-<td style="text-align: right;">2</td>
-<td>Folder</td>
-<td style="text-align: right;">3.00</td>
-<td><code>Folder £ 3.0</code></td>
-</tr>
-<tr>
-<td style="text-align: right;">3</td>
-<td>Pencil</td>
-<td style="text-align: right;">0.80</td>
-<td><code>Pencil £ 0.8</code></td>
-</tr>
-</tbody>
-</table>
-<p>Commas in <code>print()</code> put a space between each value. Python displays <code>2.50</code>
-as <code>2.5</code> and <code>3.00</code> as <code>3.0</code>; these are the same numeric values.</p>
-</div>
 
 
 
