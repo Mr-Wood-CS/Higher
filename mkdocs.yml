@@ -1,5 +1,15 @@
 site_name: Higher Computer Science
 
+exclude_docs: |
+    /02-Software-Development/2.1.1-analysis-tasks.md
+    /02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.4-sub-programs-putting-it-all-together.md
+    /02-Software-Development/2.3-Software-Implementation/02-Pre-Defined-Functions/4.5.1-pre-defined-functions-putting-it-all-together.md
+    /02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.2-parallel-arrays-putting-it-all-together.md
+    /02-Software-Development/2.3-Software-Implementation/04-File-Handling/4.12-file-handling-putting-it-all-together.md
+    /02-Software-Development/2.3-Software-Implementation/05-Records/4.9-records-putting-it-all-together.md
+    /02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.16-algorithms-putting-it-all-together.md
+    /02-Software-Development/3.1.5-design-modules-data-flow-tasks.md
+
 nav:
     - Home: 'index.md'
     - 01 - Development Methodologies: '01-Development-Methodologies/1.1-development-methodologies.md'
@@ -21,26 +31,20 @@ nav:
             - Planning: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.1-sub-programs.md'
             - Creating and Calling: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.2-parameter-passing.md'
             - Scope of Variables: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.3-scope-of-variables.md'
-            - Putting It All Together: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.4-sub-programs-putting-it-all-together.md'
           - Pre-defined Functions:
             - Explanation: '02-Software-Development/2.3-Software-Implementation/02-Pre-Defined-Functions/4.5-pre-defined-functions.md'
-            - Putting It All Together: '02-Software-Development/2.3-Software-Implementation/02-Pre-Defined-Functions/4.5.1-pre-defined-functions-putting-it-all-together.md'
           - Parallel 1D Arrays:
             - Explanation: '02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.1-parallel-1d-arrays.md'
-            - Tasks: '02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.2-parallel-arrays-putting-it-all-together.md'
           - Records:
             - Records: '02-Software-Development/2.3-Software-Implementation/05-Records/4.7-records.md'
             - Arrays of Records: '02-Software-Development/2.3-Software-Implementation/05-Records/4.8-arrays-of-records.md'
-            - Putting It All Together: '02-Software-Development/2.3-Software-Implementation/05-Records/4.9-records-putting-it-all-together.md'
           - File Handling:
             - Text Files: '02-Software-Development/2.3-Software-Implementation/04-File-Handling/4.10-file-handling-txt.md'
             - CSV Files: '02-Software-Development/2.3-Software-Implementation/04-File-Handling/4.11-file-handling-csv.md'
-            - Putting It All Together: '02-Software-Development/2.3-Software-Implementation/04-File-Handling/4.12-file-handling-putting-it-all-together.md'
           - Algorithms:
             - Linear Search: '02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.13-linear-search.md'
             - Finding Minimum and Maximum: '02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.14-finding-minimum-and-maximum.md'
             - Count Occurrences: '02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.15-count-occurrences.md'
-            - Putting It All Together: '02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.16-algorithms-putting-it-all-together.md'
         - Testing:
           - Overview: '02-Software-Development/2.4-Testing/01-Testing.md'
           - Test Plans: '02-Software-Development/2.4-Testing/02-Test-Plans.md'
