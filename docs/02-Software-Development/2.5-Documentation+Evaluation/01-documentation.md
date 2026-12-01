@@ -8,17 +8,17 @@ Documentation records information about the software for the people who use it o
 
 ## What to document
 
-| Documentation | Who uses it and why | Stockroom example |
+A school uses a program to track consent for trips. Staff record each pupil’s response and use the program to find out which forms are still due.
+
+| Documentation | Who uses it and why | School trip consent tracker |
 |---|---|---|
-| Requirements and design | Developers use them to understand what to build and how the solution is organised. | The requirements say that products with stock **below** the threshold appear in the report. The design shows which module selects them. |
-| Code comments | Developers use them to understand decisions that affect how the program works. | A comment explains why products with stock exactly equal to the threshold stay off the report. |
-| Test plan and results | Testers use them to repeat checks and record what happened. | With a threshold of 5, the plan expects a product with 4 units to appear and one with 5 units to stay off the report. |
-| User instructions | Staff use them to complete tasks and understand the results. | A short guide explains how to enter the threshold and what “No products to reorder” means. |
+| Requirements and design | Developers use them to plan what to build and how to organise the solution. | The requirements say that staff can record consent and list forms still due. The design identifies the module that builds that list. |
+| Code comments | Developers use them to understand decisions in the code. | A comment explains that both consent and refusal count as completed responses. The report lists only pupils whose response is pending. |
+| Test plan and results | Testers use them to repeat checks and record what happened. | With one pending response and one refusal, the expected report contains only the pupil with the pending response. The tester records the actual result after running the test. |
+| User instructions | Staff use them to complete tasks and interpret results. | A short guide shows staff how to find a pupil, save a response and generate the list of forms still due. |
 
 ## Documentation in iterative and agile development
 
 In an **iterative** approach, a detailed specification gives the project a starting point. Design records, code comments and test plans are developed as the project progresses and revised when earlier stages are revisited.
 
-In an **agile** approach, a team produces the documentation it needs to support the current work. For example, if feedback changes the reorder rule during a sprint, the team updates the relevant requirement, test and user instructions.
-
-
+In an **agile** approach, a team produces the documentation it needs to support the current work. For example, if staff ask to see each pupil’s class on the list of forms still due, the team updates the relevant requirement, test and user instructions during the sprint.

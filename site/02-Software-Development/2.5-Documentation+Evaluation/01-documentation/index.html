@@ -4718,41 +4718,41 @@
 </div>
 <p>Documentation records information about the software for the people who use it or work on it. Write it as the project develops and update it when the requirements, design or behaviour change.</p>
 <h2 id="what-to-document">What to document</h2>
+<p>A school uses a program to track consent for trips. Staff record each pupil’s response and use the program to find out which forms are still due.</p>
 <table>
 <thead>
 <tr>
 <th>Documentation</th>
 <th>Who uses it and why</th>
-<th>Swimming lesson booking example</th>
+<th>School trip consent tracker</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Requirements and design</td>
-<td>Developers use them to understand what to build and how the solution is organised.</td>
-<td>The requirements say that a booking is accepted only when the chosen lesson has a free place. The design shows which module checks availability.</td>
+<td>Developers use them to plan what to build and how to organise the solution.</td>
+<td>The requirements say that staff can record consent and list forms still due. The design identifies the module that builds that list.</td>
 </tr>
 <tr>
 <td>Code comments</td>
-<td>Developers use them to understand decisions that affect how the program works.</td>
-<td>A comment explains why the program updates the number of free places only after saving the booking.</td>
+<td>Developers use them to understand decisions in the code.</td>
+<td>A comment explains that both consent and refusal count as completed responses. The report lists only pupils whose response is pending.</td>
 </tr>
 <tr>
 <td>Test plan and results</td>
 <td>Testers use them to repeat checks and record what happened.</td>
-<td>The plan checks that booking the last free place succeeds and that a second booking for the same lesson is refused.</td>
+<td>With one pending response and one refusal, the expected report contains only the pupil with the pending response. The tester records the actual result after running the test.</td>
 </tr>
 <tr>
 <td>User instructions</td>
-<td>Staff use them to complete tasks and understand the results.</td>
-<td>A short guide shows reception staff how to choose a lesson, enter a swimmer’s name and confirm the booking.</td>
+<td>Staff use them to complete tasks and interpret results.</td>
+<td>A short guide shows staff how to find a pupil, save a response and generate the list of forms still due.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="documentation-in-iterative-and-agile-development">Documentation in iterative and agile development</h2>
 <p>In an <strong>iterative</strong> approach, a detailed specification gives the project a starting point. Design records, code comments and test plans are developed as the project progresses and revised when earlier stages are revisited.</p>
-<p>In an <strong>agile</strong> approach, a team produces the documentation it needs to support the current work. For example, if feedback changes the confirmation screen to show the lesson time during a sprint, the team updates the relevant requirement, test and user instructions.</p>
-<p><a href="https://www.sqa.org.uk/sqa/files_ccc/h-course-spec-computing-science.pdf#page=68">Higher Computing Science course specification, Appendix 1</a></p>
+<p>In an <strong>agile</strong> approach, a team produces the documentation it needs to support the current work. For example, if staff ask to see each pupil’s class on the list of forms still due, the team updates the relevant requirement, test and user instructions during the sprint.</p>
 
 
 
