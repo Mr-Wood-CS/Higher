@@ -51,6 +51,9 @@ nav:
           - Types of Error: '02-Software-Development/2.4-Testing/05-Types-of-Error.md'
           - Debugging Techniques: '02-Software-Development/2.4-Testing/06-Debugging-Techniques.md'
           - Testing Programs That Use Arrays: '02-Software-Development/2.4-Testing/07-Testing-Arrays.md'
+        - Documentation and Evaluation:
+          - Documentation: '02-Software-Development/2.5-Documentation+Evaluation/01-documentation.md'
+          - Evaluation: '02-Software-Development/2.5-Documentation+Evaluation/02-evaluation.md'
     - 03 - Computer Systems:
         - Data Representation:
           - Storing Negative Numbers: '03-computer-systems/01-data-representation/1.1-twos-compliment.md'
