@@ -4,9 +4,8 @@ nav:
     - Home: 'index.md'
     - 01 - Development Methodologies: '01-Development-Methodologies/1.1-development-methodologies.md'
     - 02 - Software Design and Development:
-        - Analysis:
-          - Explanation: '02-Software-Development/2.1-Analysis/2.1-analysis.md'
-          - Analysis Tasks: '02-Software-Development/2.1.1-analysis-tasks.md'
+        - Analysis: '02-Software-Development/2.1-Analysis/2.1-analysis.md'
+          #- Analysis Tasks: '02-Software-Development/2.1.1-analysis-tasks.md'
         - Design:
           - Explanation: '02-Software-Development/2.2-Design/01-design.md'
           - Data Flow In and Out: '02-Software-Development/2.2-Design/02-data-flow-in-out.md'
