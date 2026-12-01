@@ -31,8 +31,7 @@ nav:
             - Planning: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.1-sub-programs.md'
             - Creating and Calling: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.2-parameter-passing.md'
             - Scope of Variables: '02-Software-Development/2.3-Software-Implementation/01-Subprograms/4.3-scope-of-variables.md'
-          - Pre-defined Functions:
-            - Explanation: '02-Software-Development/2.3-Software-Implementation/02-Pre-Defined-Functions/4.5-pre-defined-functions.md'
+          - Pre-defined Functions: '02-Software-Development/2.3-Software-Implementation/02-Pre-Defined-Functions/4.5-pre-defined-functions.md'
           - Parallel 1D Arrays: '02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.1-parallel-1d-arrays.md'
           - Records:
             - Records: '02-Software-Development/2.3-Software-Implementation/05-Records/4.7-records.md'
