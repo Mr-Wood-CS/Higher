@@ -68,64 +68,23 @@ nav:
         - Analysis:
           - End-User Requirements: '04-database-development/1.1-End-User-Requirements.md'
           - Functional Requirements: '04-database-development/1.2-Functional-Requirements.md'
-          - GDPR: '04-database-development/1.3-General-Data-Protection-Regulation.md'
+          - GDPR (National 5 recap): '04-database-development/1.3-General-Data-Protection-Regulation.md'
         - Design:
           - Entities and Attributes: '04-database-development/2.1-Entities-and-Attributes.md'
+          - Entity Relationship Diagrams (ERDs): '04-database-development/2.1a-Entity-Relationship-Diagrams.md'
           - Primary, Foreign and Compound Keys: '04-database-development/2.2-Primary-Foreign-and-Compound-Keys.md'
           - Referential Integrity: '04-database-development/2.3-Referential-Integrity.md'
+          - Data Dictionary: '04-database-development/2.5-Data-Dictionary.md'
           - Query Design: '04-database-development/2.4-Query-Design.md'
         - Implementation:
+          - Youth Club Example Records: '04-database-development/3.0-Youth-Club-Database.md'
+          - Three-Table SELECT: '04-database-development/3.5-SQL-Three-Table-Select.md'
           - SQL Wildcards: '04-database-development/3.1-SQL-Wildcards.md'
           - SQL Aggregate Functions: '04-database-development/3.2-SQL-Aggregate-Functions.md'
           - SQL Values and Aliases: '04-database-development/3.3-SQL-Values-&-Aliases.md'
           - SQL Update Operations: '04-database-development/3.4-SQL-Update-Operations.md'
-    - Program Challenges:
-      - Overview: 'program-challenges/index.md'
-      - 🔥:
-        - Name Change: 'program-challenges/level-1/Name Change.md'
-        - Area Calc: 'program-challenges/level-1/Area Calc.md'
-        - Largest Number: 'program-challenges/level-1/Largest Number.md'
-        - Number Changer: 'program-challenges/level-1/Number Changer.md'
-        - Jim's Bonus Scheme: "program-challenges/level-1/Jim's Bonus Scheme.md"
-      - 🔥🔥:
-        - Bigger and Bigger: 'program-challenges/level-2/Bigger and Bigger.md'
-        - Form Chooser: 'program-challenges/level-2/Form Chooser.md'
-        - Taxi Fare: 'program-challenges/level-2/Taxi Fare.md'
-        - Password Check: 'program-challenges/level-2/Password Check.md'
-        - Secret Agent: 'program-challenges/level-2/Secret Agent.md'
-        - New Email: 'program-challenges/level-2/New Email.md'
-        - Bonus Payment: 'program-challenges/level-2/Bonus Payment.md'
-        - BMI Checker: 'program-challenges/level-2/BMI Checker.md'
-        - Magic 8 Ball: 'program-challenges/level-2/Magic 8 Ball.md'
-        - km to Miles: 'program-challenges/level-2/km to Miles.md'
-        - Random Number Generator: 'program-challenges/level-2/Random Number Generator.md'
-      - 🔥🔥🔥:
-        - Ice Cream!: 'program-challenges/level-3/Ice Cream!.md'
-        - Cake Maker: 'program-challenges/level-3/Cake Maker.md'
-        - Five A Day: 'program-challenges/level-3/Five A Day.md'
-        - Squares and Cubes: 'program-challenges/level-3/Squares and Cubes.md'
-        - Lower Case: 'program-challenges/level-3/Lower Case.md'
-        - Go Kart: 'program-challenges/level-3/Go Kart.md'
-        - Pick A Card: 'program-challenges/level-3/Pick A Card.md'
-        - Darts: 'program-challenges/level-3/Darts.md'
-        - Averages: 'program-challenges/level-3/Averages.md'
-        - Times Tables: 'program-challenges/level-3/Times Tables.md'
-      - 🔥🔥🔥🔥:
-        - Bingo!: 'program-challenges/level-4/Bingo!.md'
-        - OCR Tech: 'program-challenges/level-4/OCR Tech.md'
-        - OCR FC - Goals Array: 'program-challenges/level-4/OCR FC - Goals Array.md'
-        - Game Time - Day Of The Week: 'program-challenges/level-4/Game Time - Day Of The Week.md'
-        - Logging In: 'program-challenges/level-4/Logging In.md'
-        - Email Validator: 'program-challenges/level-4/Email Validator.md'
-        - Pin Checker: 'program-challenges/level-4/Pin Checker.md'
-        - 6th Form Admissions: 'program-challenges/level-4/6th Form Admissions.md'
-        - Free Electricity!: 'program-challenges/level-4/Free Electricity!.md'
-        - How Many Cars?: 'program-challenges/level-4/How Many Cars.md'
-      - 🔥🔥🔥🔥🔥:
-        - Game Time - Total Time: 'program-challenges/level-5/Game Time - Total Time.md'
-        - Inverse Image: 'program-challenges/level-5/Inverse Image.md'
-        - Battleships: 'program-challenges/level-5/Battleships.md'
-
+        - Testing: '04-database-development/4.1-Testing.md'
+        - Evaluation: '04-database-development/5.1-Evaluation.md'
 
 markdown_extensions:
       - admonition

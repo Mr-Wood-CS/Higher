@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 189" role="img" aria-labelledby="title description">
+  <title id="title">The Member table represents the Member entity</title>
+  <desc id="description">The Member table represents the Member entity</desc>
+  <rect width="550" height="189" rx="10" fill="#fff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif" font-size="17">
+    <rect x="16" y="43" width="518" height="130" fill="#dbeafe"/>
+    <path d="M16 43H534V173H16Z M16 85H534 M16 129H534 M175 43V173 M303 43V173" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+    <rect x="16" y="43" width="518" height="130" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="52" y="29" text-anchor="middle" font-weight="bold">Member</text>
+    <text x="95" y="70" text-anchor="middle" font-weight="bold">MemberID</text>
+    <text x="239" y="70" text-anchor="middle" font-weight="bold">FirstName</text>
+    <text x="418" y="70" text-anchor="middle" font-weight="bold">Surname</text>
+    <text x="95" y="114" text-anchor="middle">1</text>
+    <text x="239" y="114" text-anchor="middle">Max</text>
+    <text x="418" y="114" text-anchor="middle">Khan</text>
+    <text x="95" y="158" text-anchor="middle">3</text>
+    <text x="239" y="158" text-anchor="middle">Mia</text>
+    <text x="418" y="158" text-anchor="middle">Brown</text>
+  </g>
+</svg>

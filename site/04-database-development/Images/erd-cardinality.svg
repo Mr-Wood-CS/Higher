@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 279" role="img" aria-labelledby="title description">
+  <title id="title">Three ERD cardinalities</title>
+  <desc id="description">Plain lines at both ends mean one-to-one. A crow’s foot on one end means one-to-many. Crow’s feet at both ends mean many-to-many.</desc>
+  <rect width="780" height="279" rx="10" fill="#fff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif" font-size="17">
+    <text x="94" y="65" text-anchor="middle" font-weight="bold">One-to-one</text>
+    <rect x="180" y="35" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="262" y="65" text-anchor="middle" font-weight="bold">Member</text>
+    <rect x="594" y="35" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="676" y="65" text-anchor="middle" font-weight="bold">Membership Card</text>
+    <path d="M344 59H594" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="469" y="47" text-anchor="middle">holds</text>
+    <text x="94" y="151" text-anchor="middle" font-weight="bold">One-to-many</text>
+    <rect x="180" y="121" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="262" y="151" text-anchor="middle" font-weight="bold">Activity</text>
+    <rect x="594" y="121" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="676" y="151" text-anchor="middle" font-weight="bold">Registration</text>
+    <path d="M344 145H594 M594 132L565 145L594 158" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="469" y="133" text-anchor="middle">receives</text>
+    <text x="94" y="237" text-anchor="middle" font-weight="bold">Many-to-many</text>
+    <rect x="180" y="207" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="262" y="237" text-anchor="middle" font-weight="bold">Member</text>
+    <rect x="594" y="207" width="164" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="676" y="237" text-anchor="middle" font-weight="bold">Activity</text>
+    <path d="M344 231H594 M344 218L373 231L344 244 M594 218L565 231L594 244" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="469" y="219" text-anchor="middle">registers for</text>
+  </g>
+</svg>

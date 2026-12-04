@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title description">
+  <title id="title">Youth-club entity relationship diagram</title>
+  <desc id="description">One member makes many registrations and one activity receives many registrations. Each registration refers to one member and one activity.</desc>
+  <rect width="1000" height="700" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="3">
+    <path d="M345.5 473H596 M596 461L568 473L596 485 M688 208V447 M676 447L688 419L700 447"/>
+  </g>
+  <g fill="#fff" stroke="#111">
+    <rect x="200.5" y="447" width="145" height="52" stroke-width="2"/>
+    <ellipse cx="176" cy="366" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="97" cy="433" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="96" cy="521" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="203" cy="593" rx="63" ry="24" stroke-width="3"/>
+    <rect x="596" y="447" width="184" height="52" stroke-width="2"/>
+    <ellipse cx="831" cy="387" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="907" cy="462" rx="70.2" ry="24" stroke-width="3"/>
+    <ellipse cx="847" cy="552" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="642" cy="597" rx="63" ry="24" stroke-width="3"/>
+    <rect x="615.5" y="156" width="145" height="52" stroke-width="2"/>
+    <ellipse cx="512" cy="107" rx="65" ry="24" stroke-width="3"/>
+    <ellipse cx="660" cy="57" rx="75.4" ry="24" stroke-width="3"/>
+    <ellipse cx="834" cy="82" rx="75.4" ry="24" stroke-width="3"/>
+    <ellipse cx="895" cy="165" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="888" cy="253" rx="63" ry="24" stroke-width="3"/>
+    <ellipse cx="522" cy="248" rx="63" ry="24" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5">
+    <path d="M249.4 447.0L196.6 388.7"/>
+    <path d="M139.2 375H212.8"/>
+    <path d="M200.5 456.5L151.1 445.3"/>
+    <path d="M200.5 492.7L147.3 507.1"/>
+    <path d="M257.8 499.0L216.7 569.6"/>
+    <path d="M731.2 447.0L797.3 407.3"/>
+    <path d="M794.2 396H867.8"/>
+    <path d="M780.0 468.4L837.5 465.5"/>
+    <path d="M861.0 471H953.0"/>
+    <path d="M740.3 499.0L808.7 533.0"/>
+    <path d="M678.4 499.0L650.8 573.2"/>
+    <path d="M627.0 156.0L554.6 125.1"/>
+    <path d="M466.0 116H558.0"/>
+    <path d="M682.2 156.0L665.4 80.9"/>
+    <path d="M726.0 156.0L802.2 103.8"/>
+    <path d="M760.5 176.0L833.4 170.1"/>
+    <path d="M760.5 207.7L841.9 236.6"/>
+    <path d="M622.6 208.0L565.6 230.7"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#111">
+    <text x="273" y="481" font-size="25" font-weight="700">Member</text>
+    <text x="176" y="372">MemberID</text>
+    <text x="97" y="439">FirstName</text>
+    <text x="96" y="527">Surname</text>
+    <text x="203" y="599">Town</text>
+    <text x="688" y="481" font-size="25" font-weight="700">Registration</text>
+    <text x="831" y="393">MemberID*</text>
+    <text x="907" y="468">ActivityID*</text>
+    <text x="847" y="558">Status</text>
+    <text x="642" y="603">Note</text>
+    <text x="688" y="190" font-size="25" font-weight="700">Activity</text>
+    <text x="512" y="113">ActivityID</text>
+    <text x="660" y="63">ActivityName</text>
+    <text x="834" y="88">ActivityDate</text>
+    <text x="895" y="171">StartTime</text>
+    <text x="888" y="259">FeePence</text>
+    <text x="522" y="254">Indoors</text>
+    <text x="470.75" y="497">makes</text>
+    <text x="701" y="327.5" text-anchor="start">receives</text>
+    <text x="500" y="675" font-size="15">Underlined = primary key (or part of it) · * = foreign key</text>
+  </g>
+</svg>
