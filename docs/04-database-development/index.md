@@ -11,9 +11,3 @@ Higher entity-relationship diagrams (ERDs) cover **three or more entities**. At 
 | Evaluation | [Evaluate the solution](5.1-Evaluation.md) for fitness for purpose and accuracy of output. |
 
 The worked examples use the same youth-club records throughout.
-
-## National 5 recap
-
-Review [GDPR](1.3-General-Data-Protection-Regulation.md), [entities, attributes and records](2.1-Entities-and-Attributes.md#explanation), [keys](2.2-Primary-Foreign-and-Compound-Keys.md) and [referential integrity](2.3-Referential-Integrity.md) before working with the three-table design.
-
-[Qualifications Scotland Higher Computing Science course specification, printed pages 9–10](https://www.sqa.org.uk/sqa/files_ccc/h-course-spec-computing-science.pdf#page=12)
