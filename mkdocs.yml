@@ -10,6 +10,11 @@ exclude_docs: |
     /02-Software-Development/2.3-Software-Implementation/06-Algorithms/4.16-algorithms-putting-it-all-together.md
     /02-Software-Development/3.1.5-design-modules-data-flow-tasks.md
 
+not_in_nav: |
+    /02-Software-Development/4.0-implementation-overview.md
+    /02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.3-parallel-arrays-answers.md
+    /03-computer-systems/twos-complement-calculator/index.md
+
 nav:
     - Home: 'index.md'
     - 01 - Development Methodologies: '01-Development-Methodologies/1.1-development-methodologies.md'
@@ -72,19 +77,44 @@ nav:
         - Design:
           - Entities and Attributes: '04-database-development/2.1-Entities-and-Attributes.md'
           - Entity Relationship Diagrams (ERDs): '04-database-development/2.1a-Entity-Relationship-Diagrams.md'
-          - Entity-Occurrence Diagrams: '04-database-development/2.1b-Entity-Occurrence-Diagrams.md'
+          - Entity-Occurrence Diagrams:
+            - Drawing an Entity Occurrence Diagram: '04-database-development/2.1b-Entity-Occurrence-Diagrams.md'
+            - Relationship Types: '04-database-development/2.1c-Entity-Occurrence-Relationship-Types.md'
+            - Resolving Many-to-Many Relationships: '04-database-development/2.1d-Resolving-Many-to-Many-Relationships.md'
           - Primary, Foreign and Compound Keys: '04-database-development/2.2-Primary-Foreign-and-Compound-Keys.md'
           - Referential Integrity: '04-database-development/2.3-Referential-Integrity.md'
           - Data Dictionary: '04-database-development/2.5-Data-Dictionary.md'
           - Query Design: '04-database-development/2.4-Query-Design.md'
         - Implementation:
-          - Youth Club Example Records: '04-database-development/3.0-Youth-Club-Database.md'
           - Three-Table SELECT: '04-database-development/3.5-SQL-Three-Table-Select.md'
           - SQL Wildcards: '04-database-development/3.1-SQL-Wildcards.md'
           - SQL Aggregate Functions: '04-database-development/3.2-SQL-Aggregate-Functions.md'
           - SQL Values and Aliases: '04-database-development/3.3-SQL-Values-&-Aliases.md'
           - SQL Update Operations: '04-database-development/3.4-SQL-Update-Operations.md'
-        - Testing: '04-database-development/4.1-Testing.md'
+          - Worked Example:
+            - Introduction: '04-database-development/3.0-Youth-Club-Database.md'
+            - Find a Member’s Bookings: '04-database-development/3.7-Youth-Club-Three-Table-Select.md'
+            - Search Names with Wildcards: '04-database-development/3.8-Youth-Club-Wildcards.md'
+            - Summarise Fees and Registrations:
+              - Compare June Activity Fees: '04-database-development/3.9-Youth-Club-Aggregate-Functions.md'
+              - Count Bookings by Status: '04-database-development/3.9a-Youth-Club-Booking-Counts.md'
+              - Find Activities Below the Average Fee: '04-database-development/3.9b-Youth-Club-Below-Average-Fees.md'
+            - Calculate and Label Values:
+              - Show Activity Fees in Pounds: '04-database-development/3.10-Youth-Club-Values-and-Aliases.md'
+              - Calculate the Total Cost of June Activities: '04-database-development/3.10a-Youth-Club-Total-June-Fees.md'
+            - Build the June Income Report:
+              - List Confirmed June Bookings: '04-database-development/3.6a-Youth-Club-Confirmed-June-Bookings.md'
+              - Calculate Income by Activity: '04-database-development/3.6-Combined-SQL-Worked-Example.md'
+            - Change Registration Records:
+              - UPDATE a Booking: '04-database-development/3.11-Youth-Club-Update-Operations.md'
+              - INSERT a Booking: '04-database-development/3.11a-Youth-Club-Insert-Registration.md'
+              - DELETE a Booking: '04-database-development/3.11b-Youth-Club-Delete-Registration.md'
+        - Testing:
+          - Introduction: '04-database-development/4.1-Testing.md'
+          - Test a SELECT: '04-database-development/4.1a-Testing-Select.md'
+          - Test an UPDATE: '04-database-development/4.1b-Testing-Update.md'
+          - Test an INSERT: '04-database-development/4.1c-Testing-Insert.md'
+          - Test a DELETE: '04-database-development/4.1d-Testing-Delete.md'
         - Evaluation: '04-database-development/5.1-Evaluation.md'
 
 markdown_extensions:

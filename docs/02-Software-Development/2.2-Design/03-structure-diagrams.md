@@ -10,7 +10,7 @@ A school stockroom keeps a file of products. Each record holds a product code, n
 
 ### Reading the design
 
-The top box names the whole task. The four boxes beneath it show the **top-level modules**. The connecting lines show how the task is broken down. The labels beneath each module show its data flow. See [Data Flow In and Out](3.1.3-data-flow-in-out.md) for more examples.
+The top box names the whole task. The four boxes beneath it show the **top-level modules**. The connecting lines show how the task is broken down. The labels beneath each module show its data flow. See [Data Flow In and Out](02-data-flow-in-out.md) for more examples.
 
 | Label | Meaning |
 |---|---|
@@ -21,7 +21,7 @@ The selection module receives an array of product records from step 1 and a reor
 
 ### Top-level design, data flow and refinements
 
-![Stock reorder structure diagram with four modules, their IN and OUT data flow, and refinements for selecting products](Images/structure-diagram-stock-reorder.png)
+![Stock reorder structure diagram with four modules, their IN and OUT data flow, and refinements for selecting products](../Images/structure-diagram-stock-reorder.png)
 
 ### How the program builds the reorder report
 

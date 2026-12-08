@@ -70,7 +70,7 @@ The main purpose is to show the layout and the interface elements, not the final
 The example below shows a simple screen for entering quiz scores and displaying an average.
 
 <figure markdown="span">
-  ![Quiz scores wireframe](Images/wireframe.png){ width="400" }
+  ![Quiz scores wireframe](../Images/wireframe.png){ width="400" }
 </figure>
 
 This wireframe shows:

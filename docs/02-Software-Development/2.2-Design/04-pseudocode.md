@@ -34,7 +34,7 @@ The file-reading module passes back the arrays it fills. The display module rece
 
 ### Top-level design, data flow and refinements
 
-![Higher pseudocode worked example showing four modules, their data flow and numbered refinements](Images/higher-pseudocode-worked-example.png)
+![Higher pseudocode worked example showing four modules, their data flow and numbered refinements](../Images/higher-pseudocode-worked-example.png)
 
 ### How the program finds the top pupil
 

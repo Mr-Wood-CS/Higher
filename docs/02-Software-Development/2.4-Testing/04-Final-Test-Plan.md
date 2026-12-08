@@ -1,6 +1,6 @@
 # Worked Example: A Final Test Plan
 
-The following plan checks the mark-checking program described in [Test Plans](5.1.1-test-plans.md#what-should-you-test).
+The following plan checks the mark-checking program described in [Test Plans](02-Test-Plans.md#what-should-you-test).
 
 <table class="test-plan-table">
   <thead>

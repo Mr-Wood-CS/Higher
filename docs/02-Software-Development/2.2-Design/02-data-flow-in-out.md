@@ -44,7 +44,7 @@ The program reads scores from a file, calculates their average and displays it. 
 
 The same value can be `OUT` of one module and `IN` to the next. Follow `average` from step 2 back to the main program, then into step 3.
 
-![The main program passes scores to Calculate average. Calculate average passes average back to the main program.](Images/data-flow-in-out.png)
+![The main program passes scores to Calculate average. Calculate average passes average back to the main program.](../Images/data-flow-in-out.png)
 
 ## Worked example · Correct a score
 
@@ -55,6 +55,6 @@ Correct a score    (IN: scores, score position, replacement score
                     OUT: scores)
 ```
 
-![The main program passes scores to Correct a score. Correct a score passes the updated scores back to the main program.](Images/data-flow-in-out-update.png)
+![The main program passes scores to Correct a score. Correct a score passes the updated scores back to the main program.](../Images/data-flow-in-out-update.png)
 
 Here, “updated scores” in the diagram means the new contents of `scores`. Use the actual variable name `scores` in both directions. The position and replacement score are `IN` because the module uses them to make the change. Only the array is passed back.
