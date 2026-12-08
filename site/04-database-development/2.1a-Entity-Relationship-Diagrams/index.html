@@ -9,7 +9,7 @@
         <link rel="prev" href="../2.1-Entities-and-Attributes/">
       
       
-        <link rel="next" href="../2.2-Primary-Foreign-and-Compound-Keys/">
+        <link rel="next" href="../2.1b-Entity-Occurrence-Diagrams/">
       
       
         
@@ -2585,6 +2585,8 @@
       
         
       
+        
+      
     
     
     
@@ -2798,6 +2800,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.1b-Entity-Occurrence-Diagrams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entity-Occurrence Diagrams
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -3500,34 +3530,7 @@
 <p><strong>Read from Activity to Registration.</strong> One activity <strong>receives</strong> zero or more registrations. Read back the other way and each registration <strong>is for</strong> exactly one activity.</p>
 <p>An underline marks the primary key (PK). An asterisk marks a foreign key (FK). Both marks appear on the Registration IDs because each is a foreign key and part of the same primary key. If a member can register for each activity only once, no two registrations can share the same pair of IDs. The <a href="../2.2-Primary-Foreign-and-Compound-Keys/#compound-keys">compound key lesson</a> explains how <code>MemberID</code> and <code>ActivityID</code> jointly identify a registration.</p>
 <h2 id="worked-entity-occurrence-diagram">Worked entity-occurrence diagram</h2>
-<p>The ERD shows the structure and rules for all members, registrations and activities. An <strong>entity-occurrence diagram</strong> shows how specific instances are linked. In the Higher examples, a tall oval groups the instances of each entity. Inside each oval, show the identifier of each instance and draw lines between the identifiers that are linked. The Registration identifiers here are pairs because the primary key has two parts.</p>
-<p>Each row below is one registration. The first column gives the member’s ID and the second gives the activity’s ID.</p>
-<table>
-<thead>
-<tr>
-<th>MemberID</th>
-<th>ActivityID</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>3</td>
-<td>101</td>
-</tr>
-<tr>
-<td>1</td>
-<td>101</td>
-</tr>
-<tr>
-<td>1</td>
-<td>103</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Member IDs:</strong> 1 is Max Khan and 3 is Mia Brown. <strong>Activity IDs:</strong> 101 is Art Club and 103 is Music Workshop.</p>
-<p>Take the last row. It pairs member 1 with activity 103, so the diagram shows a registration labelled <code>(1, 103)</code>. One line links it to <code>1</code> in the Member oval and another links it to <code>103</code> in the Activity oval.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Images/youth-club-occurrences.svg" data-desc-position="bottom"><img alt="Member 3 links to Art Club (101). Member 1 links to Art Club (101) and Music Workshop (103). Each link passes through its registration pair." src="../Images/youth-club-occurrences.svg"></a></p>
-<p>Member 1 appears twice in the table but has one dot in the diagram, with a line to each registration. Activity 101 also has one dot with two lines because both Max and Mia registered for Art Club.</p>
+<p>See the <a href="../2.1b-Entity-Occurrence-Diagrams/#compare-the-two-diagrams">Entity-Occurrence Diagrams lesson</a> to compare individual youth-club registrations with the Member–Activity ERD. The lesson also shows the same sample with Registration as a third entity.</p>
 <h2 id="example-exam-style-question">Example exam-style question</h2>
 <div class="admonition question">
 <p class="admonition-title">Bicycle hire</p>

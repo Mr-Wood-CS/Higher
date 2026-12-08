@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 208" role="img" aria-labelledby="title description">
+  <title id="title">Activity and registration occurrences</title>
+  <desc id="description">Activity 101 links to registration (3, 101). Activity 101 links to registration (1, 101). Activity 103 links to registration (1, 103).</desc>
+  <rect width="420" height="208" rx="10" fill="#fff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif" font-size="17">
+    <text x="90" y="27" text-anchor="middle" font-weight="bold">Activity</text>
+    <ellipse cx="90" cy="122" rx="73" ry="75" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="330" y="27" text-anchor="middle" font-weight="bold">Registration</text>
+    <ellipse cx="330" cy="122" rx="73" ry="75" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="93" x2="293" y2="77" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="93" x2="293" y2="122" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="151" x2="293" y2="167" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="81" y="99" text-anchor="middle">101</text>
+    <circle cx="127" cy="93" r="4"/>
+    <text x="81" y="157" text-anchor="middle">103</text>
+    <circle cx="127" cy="151" r="4"/>
+    <text x="339" y="83" text-anchor="middle">(3, 101)</text>
+    <circle cx="293" cy="77" r="4"/>
+    <text x="339" y="128" text-anchor="middle">(1, 101)</text>
+    <circle cx="293" cy="122" r="4"/>
+    <text x="339" y="173" text-anchor="middle">(1, 103)</text>
+    <circle cx="293" cy="167" r="4"/>
+  </g>
+</svg>

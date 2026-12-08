@@ -1,0 +1,4 @@
+-- database: ./db.sqlite
+SELECT *
+FROM students
+WHERE name = 'Amira Khan';

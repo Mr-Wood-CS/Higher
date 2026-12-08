@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 208" role="img" aria-labelledby="title description">
+  <title id="title">Member–Activity ERD</title>
+  <desc id="description">Member registers for Activity. A crow’s foot at each end shows many-to-many.</desc>
+  <rect width="420" height="208" rx="10" fill="#fff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif" font-size="17">
+    <rect x="17" y="98" width="104" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <rect x="299" y="98" width="104" height="48" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="69" y="128" text-anchor="middle" font-weight="bold">Member</text>
+    <text x="351" y="128" text-anchor="middle" font-weight="bold">Activity</text>
+    <text x="210" y="105" text-anchor="middle">registers for</text>
+    <path d="M121 122H299 M121 109L150 122L121 135 M299 109L270 122L299 135" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  </g>
+</svg>

@@ -72,6 +72,7 @@ nav:
         - Design:
           - Entities and Attributes: '04-database-development/2.1-Entities-and-Attributes.md'
           - Entity Relationship Diagrams (ERDs): '04-database-development/2.1a-Entity-Relationship-Diagrams.md'
+          - Entity-Occurrence Diagrams: '04-database-development/2.1b-Entity-Occurrence-Diagrams.md'
           - Primary, Foreign and Compound Keys: '04-database-development/2.2-Primary-Foreign-and-Compound-Keys.md'
           - Referential Integrity: '04-database-development/2.3-Referential-Integrity.md'
           - Data Dictionary: '04-database-development/2.5-Data-Dictionary.md'

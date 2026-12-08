@@ -2583,6 +2583,8 @@
       
         
       
+        
+      
     
     
     
@@ -2669,6 +2671,34 @@
     
   
     Entity Relationship Diagrams (ERDs)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="2.1b-Entity-Occurrence-Diagrams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entity-Occurrence Diagrams
   
 
     
@@ -3125,6 +3155,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#higher-specification-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Higher specification criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -3190,37 +3239,93 @@
 
 <h1 id="database-design-and-development">Database Design and Development</h1>
 <p>Higher entity-relationship diagrams (ERDs) cover <strong>three or more entities</strong>. At Higher you write, run, read and explain SQL using <strong>pre-populated relational databases with three or more linked tables</strong>.</p>
+<h2 id="higher-specification-criteria">Higher specification criteria</h2>
 <table>
 <thead>
 <tr>
 <th>Phase</th>
-<th>Higher outcomes</th>
+<th>Criterion</th>
+<th>What you should be able to do</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Analysis</td>
-<td>Identify <a href="1.1-End-User-Requirements/">end-user requirements</a> and turn them into <a href="1.2-Functional-Requirements/">functional requirements</a>.</td>
+<td><a href="1.1-End-User-Requirements/">End-user requirements</a></td>
+<td>Identify what the users need to do with the database.</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><a href="1.2-Functional-Requirements/">Functional requirements</a></td>
+<td>Identify what the database must store and do to meet those needs.</td>
 </tr>
 <tr>
 <td>Design</td>
-<td>Draw <a href="2.1a-Entity-Relationship-Diagrams/">ERDs and entity-occurrence diagrams</a>, naming relationships and showing cardinality. Explain <a href="2.2-Primary-Foreign-and-Compound-Keys/">compound keys</a> and produce a <a href="2.5-Data-Dictionary/">data dictionary</a> for three or more entities. Design a <a href="2.4-Query-Design/">query</a> by specifying source tables or queries, fields, search criteria, sort order, calculations and grouping.</td>
+<td><a href="2.1a-Entity-Relationship-Diagrams/">Entity relationship diagrams</a></td>
+<td>Describe and draw ERDs with three or more entities. Show entity names, attributes, relationship names and cardinality (one-to-one, one-to-many and many-to-many).</td>
+</tr>
+<tr>
+<td>Design</td>
+<td><a href="2.1b-Entity-Occurrence-Diagrams/">Entity-occurrence diagrams</a></td>
+<td>Describe and illustrate how specific instances of entities are linked.</td>
+</tr>
+<tr>
+<td>Design</td>
+<td><a href="2.2-Primary-Foreign-and-Compound-Keys/#compound-keys">Compound keys</a></td>
+<td>Describe and illustrate how two or more fields together identify a record.</td>
+</tr>
+<tr>
+<td>Design</td>
+<td><a href="2.5-Data-Dictionary/">Data dictionaries</a></td>
+<td>Describe and produce a data dictionary for three or more entities. Include entity and attribute names, primary and foreign keys, attribute types (text, number, date, time and Boolean), attribute sizes and validation (presence, restricted choice, field length and range).</td>
+</tr>
+<tr>
+<td>Design</td>
+<td><a href="2.4-Query-Design/">Query design</a></td>
+<td>Design a query by specifying its source tables or queries, fields, search criteria, sort order, calculations and grouping.</td>
 </tr>
 <tr>
 <td>Implementation</td>
-<td>Explain a <a href="3.5-SQL-Three-Table-Select/">three-table SELECT</a> using <code>WHERE</code>, <code>GROUP BY</code> and <code>ORDER BY</code>. Use <a href="3.1-SQL-Wildcards/">wildcards</a>, <a href="3.2-SQL-Aggregate-Functions/">aggregate functions</a> (MIN, MAX, AVG, SUM and COUNT), <a href="3.3-SQL-Values-%26-Aliases/">computed values and aliases</a>, and <a href="3.4-SQL-Update-Operations/">INSERT, UPDATE and DELETE</a>. Read and explain what the SQL does.</td>
+<td><a href="3.5-SQL-Three-Table-Select/">SELECT</a> and <a href="3.4-SQL-Update-Operations/">UPDATE, INSERT and DELETE</a></td>
+<td>Describe, exemplify and use these SQL statements with pre-populated relational databases that have three or more linked tables. Read and explain what the SQL does.</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td><a href="3.5-SQL-Three-Table-Select/">Filtering, grouping and sorting</a></td>
+<td>Use <code>WHERE</code> to filter records, <code>GROUP BY</code> to group them and <code>ORDER BY</code> to sort the results.</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td><a href="3.1-SQL-Wildcards/">Wildcards</a></td>
+<td>Use wildcard patterns to search text.</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td><a href="3.2-SQL-Aggregate-Functions/">Aggregate functions</a></td>
+<td>Use <code>MIN</code>, <code>MAX</code>, <code>AVG</code>, <code>SUM</code> and <code>COUNT</code>.</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td><a href="3.3-SQL-Values-%26-Aliases/">Computed values and aliases</a></td>
+<td>Calculate values in a query and give result columns meaningful headings.</td>
 </tr>
 <tr>
 <td>Testing</td>
-<td><a href="4.1-Testing/">Test SQL operations</a> by comparing expected and actual results on known data.</td>
+<td><a href="4.1-Testing/">Testing SQL</a></td>
+<td>Describe and illustrate how to test that SQL operations work correctly.</td>
 </tr>
 <tr>
 <td>Evaluation</td>
-<td><a href="5.1-Evaluation/">Evaluate the solution</a> for fitness for purpose and accuracy of output.</td>
+<td><a href="5.1-Evaluation/">Evaluating the solution</a></td>
+<td>Evaluate the solution for fitness for purpose and accuracy of output.</td>
 </tr>
 </tbody>
 </table>
+<p><a href="https://www.sqa.org.uk/sqa/files_ccc/h-course-spec-computing-science.pdf#page=12">Higher Computing Science course specification, printed pages 9–10</a></p>
+<div class="admonition warning">
+<p class="admonition-title">Note</p>
 <p>The worked examples use the same youth-club records throughout.</p>
+</div>
 
 
 

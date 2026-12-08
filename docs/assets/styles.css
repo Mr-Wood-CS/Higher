@@ -47,3 +47,16 @@
     font-weight: 700;
     text-align: center;
 }
+
+.md-typeset .centered-lesson-media {
+    text-align: center;
+}
+
+.md-typeset .centered-lesson-media table {
+    text-align: start;
+}
+
+.md-typeset .centered-lesson-diagram {
+    display: block;
+    margin-inline: auto;
+}
