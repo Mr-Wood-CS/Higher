@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 208" role="img" aria-labelledby="title description">
+  <title id="title">Headteacher and school occurrences</title>
+  <desc id="description">Headteacher H01 links to school S01. Headteacher H02 links to school S02. Headteacher H03 links to school S03.</desc>
+  <rect width="420" height="208" rx="10" fill="#fff"/>
+  <g fill="#0f172a" font-family="system-ui, sans-serif" font-size="17">
+    <text x="90" y="27" text-anchor="middle" font-weight="bold">Headteacher</text>
+    <ellipse cx="90" cy="122" rx="80" ry="82" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="330" y="27" text-anchor="middle" font-weight="bold">School</text>
+    <ellipse cx="330" cy="122" rx="80" ry="82" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="77" x2="293" y2="77" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="122" x2="293" y2="122" stroke="#1e3a8a" stroke-width="2"/>
+    <line x1="127" y1="167" x2="293" y2="167" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="81" y="83" text-anchor="middle">H01</text>
+    <circle cx="127" cy="77" r="4"/>
+    <text x="81" y="128" text-anchor="middle">H02</text>
+    <circle cx="127" cy="122" r="4"/>
+    <text x="81" y="173" text-anchor="middle">H03</text>
+    <circle cx="127" cy="167" r="4"/>
+    <text x="339" y="83" text-anchor="middle">S01</text>
+    <circle cx="293" cy="77" r="4"/>
+    <text x="339" y="128" text-anchor="middle">S02</text>
+    <circle cx="293" cy="122" r="4"/>
+    <text x="339" y="173" text-anchor="middle">S03</text>
+    <circle cx="293" cy="167" r="4"/>
+  </g>
+</svg>
