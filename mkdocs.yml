@@ -11,6 +11,7 @@ exclude_docs: |
     /02-Software-Development/3.1.5-design-modules-data-flow-tasks.md
 
 not_in_nav: |
+    /03-computer-systems/01-data-representation/1.2d-Floating-Point-Worked-Examples.md
     /02-Software-Development/4.0-implementation-overview.md
     /02-Software-Development/2.3-Software-Implementation/03-Parallel-Arrays/4.3.3-parallel-arrays-answers.md
     /03-computer-systems/twos-complement-calculator/index.md
@@ -62,8 +63,22 @@ nav:
     - 03 - Computer Systems:
         - Data Representation:
           - Storing Negative Numbers: '03-computer-systems/01-data-representation/1.1-twos-compliment.md'
-          - Floating-Point Representation: '03-computer-systems/01-data-representation/1.2-Floating-Point-Representation.md'
-          - Range of Positive and Negative Integers: '03-computer-systems/01-data-representation/1.3-range-of-positive-and-negative-integers.md'
+          - Floating-Point Representation:
+            - Introduction: '03-computer-systems/01-data-representation/1.2-Floating-Point-Representation.md'
+            - Mantissa, Exponent and Normalisation: '03-computer-systems/01-data-representation/1.2a-Floating-Point-Normalisation.md'
+            - Reading the Mantissa and Exponent: '03-computer-systems/01-data-representation/1.2b-Floating-Point-Reading.md'
+            - Representing Negative Numbers: '03-computer-systems/01-data-representation/1.2c-Floating-Point-Negative-Numbers.md'
+            - Worked Examples:
+              - Positive Mixed Number: '03-computer-systems/01-data-representation/1.2d1-Floating-Point-Positive-Mixed-Number.md'
+              - Small Positive Fraction: '03-computer-systems/01-data-representation/1.2d2-Floating-Point-Small-Positive-Fraction.md'
+              - Negative Fraction: '03-computer-systems/01-data-representation/1.2d3-Floating-Point-Negative-Fraction.md'
+              - Reading a Stored Number: '03-computer-systems/01-data-representation/1.2d4-Floating-Point-Read-Stored-Number.md'
+            - Range and Precision: '03-computer-systems/01-data-representation/1.2e-Floating-Point-Range-and-Precision.md'
+          - Range of Positive and Negative Integers:
+            - Introduction: '03-computer-systems/01-data-representation/1.3-range-of-positive-and-negative-integers.md'
+            - Unsigned Integers: '03-computer-systems/01-data-representation/1.3a-unsigned-integer-range.md'
+            - Signed Integers: '03-computer-systems/01-data-representation/1.3b-signed-integer-range.md'
+            - Compare the Ranges: '03-computer-systems/01-data-representation/1.3c-compare-integer-ranges.md'
         - Computer Architecture:
           - Components and Buses: '03-computer-systems/02-computer-architecture/2.1-computer-architecture.md'
           - Fetch–Execute Cycle: '03-computer-systems/02-computer-architecture/2.2-fetch-execute-cycle.md'
